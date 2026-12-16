@@ -1,265 +1,45 @@
-import React from "react";
+import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faShoppingCart } from "@fortawesome/free-solid-svg-icons";
-import image31 from "./IMG/asset 31.jpeg";
-const SportsProducts = () => {
-  return (
-    <>
-      <div className="instagram-story-section">
-        <div className="story-container">
-          {/* Individual story components */}
-          <div className="story">
-            <img
-              src={
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2DW99hogrX880K80Zqbp_4BlPXoGVqYBOQFTQM4KI-HXK3iaooNc-X33MN8lK_OFB1M&usqp=CAU"
-              }
-              alt="Adidas"
-            />
-            <p className="username">Adidas</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4-p4AAMqaBHKC1eqyTRmzPvlGr4VOpOWycCtnfjJv1w&s"
-              }
-              alt="Nike"
-            />
-            <p className="username">Nike</p>
-          </div>
+import { faShoppingBag } from "@fortawesome/free-solid-svg-icons";
+import "./style.css";
+import football from "./IMG/football.jpg";
+import basketball from "./IMG/basketball.jpg";
+import tennis from "./IMG/tennis.jpg";
+import swimming from "./IMG/swimming.jpg";
+import golf from "./IMG/golf.jpg";
+import weight from "./IMG/weight.jpeg";
 
-          <div className="story">
-            <img
-              src="https://assets.turbologo.com/blog/en/2019/11/19084917/puma-logo-cover-958x575.png"
-              alt="Puma"
-            />
-            <p className="username">Puma</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkS47MC8QA5Zft3OVq_4ho07tPH5FWQ_uqGbBK4Pogau6zOxMiVtWtcyncXubNWbPtpEk&usqp=CAU"
-              }
-              alt="Reebok"
-            />
-            <p className="username">Reebok</p>
-          </div>
+const products = [
+  { name: "Match-day football", category: "FOOTBALL", price: 20.99, description: "Reliable touch and control for training or match day.", image: football, tag: "BESTSELLER" },
+  { name: "Court-side basketball", category: "BASKETBALL", price: 25.99, description: "A grippy, durable ball made for indoor and outdoor play.", image: basketball, tag: "FAN FAVOURITE" },
+  { name: "Control tennis racket", category: "TENNIS", price: 89.99, description: "Find your rhythm with a balanced, easy-swing frame.", image: tennis, tag: "NEW SEASON" },
+  { name: "Everyday swim kit", category: "SWIMMING", price: 34.99, description: "Comfortable essentials for early laps and long sessions.", image: swimming, tag: "READY TO MOVE" },
+  { name: "Weekend golf set", category: "GOLF", price: 149.99, description: "Thoughtful essentials for a confident day on the course.", image: golf, tag: "PLAYER PICK" },
+  { name: "Train strong set", category: "TRAINING", price: 39.99, description: "Build a routine with gear that keeps up with you.", image: weight, tag: "TRAINING" },
+];
 
-          <div className="story">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRufsjvDqCCRFjS_TGQv3DqbI1tyWs8Ow7OSPsEO2XCzCqWHftAWQ0iFiAK536U8dJ-bU&usqp=CAU"
-              alt="New Balance"
-            />
-            <p className="username">New Balance</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIN2QXtlMuocoVH8Kx7cApxGvh5VAyo8Nebxw1PfQDYzYL0gqphkdAFfOOjakRtRXLM2I&usqp=CAU"
-              }
-              alt="Mercedes"
-            />
-            <p className="username">Mercedes</p>
-          </div>
-          <div className="story">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBQyh7tgP1TIkgtuDqrG5nG1thkrx1PticzOwhvnI0rA&s"
-              alt="Sports"
-            />
-            <p className="username">Sports</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy0JMy-jLq020_X75y4Md5dUuOoR1G8uQFl9ASqqL3SA&s"
-              }
-              alt="SS"
-            />
-            <p className="username">SS</p>
-          </div>
-          <div className="story">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyzOH2CGSXnF58dl43E4x8z_qlJnQ4xMZLii-lPLdJ2CzuSUgG9tYAESLEe2P6_gsBFU8&usqp=CAU"
-              alt="NIVEA"
-            />
-            <p className="username">NIVEA</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://cdn.dribbble.com/userupload/9751802/file/original-bc8868b79e6600a5e27a7a51253fef4b.jpg?resize=752x"
-              }
-              alt="YONEX"
-            />
-            <p className="username">YONEX</p>
-          </div>
-          <div className="story">
-            <img
-              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8GBoEZkABtItKV1rnuiPDD3qI47ouLsylcEma311HSg&s"
-              alt="BMW"
-            />
-            <p className="username">BMW</p>
-          </div>
-          <div className="story">
-            <img
-              src={
-                "https://pixellogo.com/cdn/shop/products/F1-logo_827x.png?v=1574506191"
-              }
-              alt="F1"
-            />
-            <p className="username">Formula One</p>
-          </div>
-          {/* Add more story components as needed */}
-        </div>
-      </div>
-      {/* Add more story components as needed */}
-      {/* <section className="sec-1">
-        <div className="img-part">
-          <img src={image31} alt="Background" />
-          <div className="content-part">
-            <h1>SHOP NOW!!</h1>
-          </div>
-          <div className="square"></div>
-        </div>
-      </section> */}
-      <div className="row">
-        {/* Product 1: Football */}
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://m.media-amazon.com/images/I/61uxKvea0OL._AC_UF894,1000_QL80_.jpg"
-              alt="Football"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Football</h5>
-              <p className="card-text">Price: $20.99</p>
-              <p className="card-text">
-                High-quality football for training and matches.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
+const brands = [
+  { name: "All gear" },
+  { name: "Nike", image: "https://cdn.simpleicons.org/nike/111111" },
+  { name: "Adidas", image: "https://cdn.simpleicons.org/adidas/111111" },
+  { name: "Puma", image: "https://cdn.simpleicons.org/puma/111111" },
+  { name: "Reebok", image: "https://cdn.simpleicons.org/reebok/111111" },
+  { name: "New Balance", image: "https://cdn.simpleicons.org/newbalance/111111" },
+  { name: "Yonex", image: "https://cdn.simpleicons.org/yonex/111111" },
+];
 
-        {/* Product 2: Basketball */}
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://assets.adidas.com/images/h_840,f_auto,q_auto,fl_lossy,c_fill,g_auto/b0fb9b84a6cd4707b489ae3d0129b96c_9366/3-Stripes_Rubber_Mini_Basketball_Orange_HM4971_01_standard.jpg"
-              alt="Basketball"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Basketball</h5>
-              <p className="card-text">Price: $25.99</p>
-              <p className="card-text">
-                Official NBA basketball for indoor and outdoor play.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://courtsidetennis.com/cdn/shop/articles/Untitled-1.png?v=1664521489"
-              alt="Tennis Racket"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Tennis Racket</h5>
-              <p className="card-text">Price: $89.99</p>
-              <p className="card-text">
-                Professional-grade tennis racket for powerful serves and precise
-                shots.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-
-        {/* Product 4: Running Shoes */}
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://media.gq.com/photos/63eba1b2275d2fef78a425c2/16:9/w_1280,c_limit/nike-running-shoes-streakfly-invincible.jpg"
-              alt="Running Shoes"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Running Shoes</h5>
-              <p className="card-text">Price: $69.99</p>
-              <p className="card-text">
-                Comfortable and durable running shoes for long-distance runs.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-
-        {/* Product 5: Yoga Mat */}
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://curveit.in/wp-content/uploads/2022/03/Untitled-design-e1649839086534.png"
-              alt="Yoga Mat"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Yoga Mat</h5>
-              <p className="card-text">Price: $29.99</p>
-              <p className="card-text">
-                Non-slip yoga mat for practicing yoga poses comfortably.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-
-        {/* Product 6: Golf Clubs Set */}
-        <div className="col-md-4">
-          <div className="card" style={{ height: "400px" }}>
-            <img
-              className="card-img-top"
-              src="https://facts.net/wp-content/uploads/2024/02/10-best-golf-club-sets-1707026693.jpg"
-              alt="Golf Clubs Set"
-              style={{ height: "50%", objectFit: "cover" }}
-            />
-            <div className="card-body" style={{ height: "50%" }}>
-              <h5 className="card-title">Golf Clubs Set</h5>
-              <p className="card-text">Price: $349.99</p>
-              <p className="card-text">
-                Complete set of golf clubs for beginners and intermediate
-                players.
-              </p>
-              <button className="btn btn-primary">Add to Cart</button>
-            </div>
-          </div>
-        </div>
-        <div className="cart">
-          <div className="cart-icon">
-            <FontAwesomeIcon className="icon" icon={faShoppingCart} />
-          </div>
-        </div>
-      </div>
-      <br />
-      <br />
-
-      <section className="sec-7" id="int">
-        <center>
-          <p style={{ color: "#777", fontSize: "15px" }}>
-            &copy; 2024 SPORTS | DESIGNED BY SPORTS TEAM
-          </p>
-        </center>
-      </section>
-    </>
-  );
-};
+function SportsProducts() {
+  const [cartCount, setCartCount] = useState(0);
+  return <main className="shop-page">
+    <div className="shop-heading"><div><p className="eyebrow">YOUR NEXT SESSION STARTS HERE</p><h1>Gear up.</h1><p>Good gear, better days. Find the kit for your kind of play.</p></div><span className="shop-count">{products.length} essentials to get you going</span></div>
+    <div className="story-container" aria-label="Shop by brand">{brands.map((brand) => <div className="story" key={brand.name}><div className={`brand-circle${brand.name === "Yonex" ? " yonex-brand" : ""}`}>{brand.image ? <img src={brand.image} alt={`${brand.name} logo`} onError={(event) => { event.currentTarget.style.display = "none"; event.currentTarget.nextSibling.style.display = "block"; }} /> : null}<span className="brand-fallback" style={{ display: brand.image ? "none" : "block" }}>{brand.name === "All gear" ? "✳" : brand.name}</span></div><p className="username">{brand.name}</p></div>)}</div>
+    <div className="products-grid">{products.map((product) => <article className="product-card" key={product.name}>
+      <div className="product-image-wrap"><img src={product.image} alt={product.name} loading="lazy" /><span className="product-tag">{product.tag}</span></div>
+      <div className="product-body"><span className="product-category">{product.category}</span><h2>{product.name}</h2><p>{product.description}</p><div className="product-buy"><strong>${product.price.toFixed(2)}</strong><button className="add-cart" type="button" onClick={() => setCartCount((count) => count + 1)}>Add to bag <span>＋</span></button></div></div>
+    </article>)}</div>
+    <div className="cart" aria-live="polite"><div className="cart-icon"><FontAwesomeIcon icon={faShoppingBag} className="icon" /><span className="cart-count">Bag · {cartCount}</span></div></div>
+    <footer className="sec-7"><p>© 2026 SportsKart · Made for the moments that move you.</p></footer>
+  </main>;
+}
 
 export default SportsProducts;
